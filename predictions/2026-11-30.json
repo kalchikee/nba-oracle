@@ -1,0 +1,71 @@
+{
+  "sport": "NBA",
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30T12:13:34.050Z",
+  "picks": [
+    {
+      "gameId": "nba-2026-11-30-WAS-CHA",
+      "home": "CHA",
+      "away": "WAS",
+      "pickedTeam": "WAS",
+      "pickedSide": "away",
+      "modelProb": 0.625,
+      "confidenceTier": "medium",
+      "extra": {
+        "gameId": "401910061",
+        "arena": "Spectrum Center",
+        "spread": -4.995500000000007,
+        "totalPoints": 228.30329999999998,
+        "mostLikelyScore": "111-116"
+      }
+    },
+    {
+      "gameId": "nba-2026-11-30-LAL-HOU",
+      "home": "HOU",
+      "away": "LAL",
+      "pickedTeam": "HOU",
+      "pickedSide": "home",
+      "modelProb": 0.6448598130841121,
+      "confidenceTier": "medium",
+      "extra": {
+        "gameId": "401910064",
+        "arena": "Toyota Center (Houston)",
+        "spread": -1.4735000000000014,
+        "totalPoints": 228.1671,
+        "mostLikelyScore": "113-115"
+      }
+    },
+    {
+      "gameId": "nba-2026-11-30-BOS-DAL",
+      "home": "DAL",
+      "away": "BOS",
+      "pickedTeam": "DAL",
+      "pickedSide": "home",
+      "modelProb": 0.6448598130841121,
+      "confidenceTier": "medium",
+      "extra": {
+        "gameId": "401910065",
+        "arena": "American Airlines Center",
+        "spread": 2.7569000000000017,
+        "totalPoints": 231.5881,
+        "mostLikelyScore": "117-114"
+      }
+    },
+    {
+      "gameId": "nba-2026-11-30-SAS-MIL",
+      "home": "MIL",
+      "away": "SAS",
+      "pickedTeam": "SAS",
+      "pickedSide": "away",
+      "modelProb": 0.85,
+      "confidenceTier": "extreme",
+      "extra": {
+        "gameId": "401910066",
+        "arena": "Fiserv Forum",
+        "spread": -10.714699999999993,
+        "totalPoints": 228.4331,
+        "mostLikelyScore": "109-119"
+      }
+    }
+  ]
+}
