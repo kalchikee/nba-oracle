@@ -1,0 +1,87 @@
+{
+  "sport": "NBA",
+  "date": "2026-12-01",
+  "generatedAt": "2026-12-01T12:17:35.482Z",
+  "picks": [
+    {
+      "gameId": "nba-2026-12-01-IND-CLE",
+      "home": "CLE",
+      "away": "IND",
+      "pickedTeam": "CLE",
+      "pickedSide": "home",
+      "modelProb": 0.6448598130841121,
+      "confidenceTier": "medium",
+      "extra": {
+        "gameId": "401910068",
+        "arena": "Rocket Arena",
+        "spread": 9.250799999999998,
+        "totalPoints": 228.3818,
+        "mostLikelyScore": "119-109"
+      }
+    },
+    {
+      "gameId": "nba-2026-12-01-ATL-MIA",
+      "home": "MIA",
+      "away": "ATL",
+      "pickedTeam": "MIA",
+      "pickedSide": "home",
+      "modelProb": 0.6448598130841121,
+      "confidenceTier": "medium",
+      "extra": {
+        "gameId": "401910070",
+        "arena": "Kaseya Center",
+        "spread": 6.064699999999988,
+        "totalPoints": 228.2123,
+        "mostLikelyScore": "117-111"
+      }
+    },
+    {
+      "gameId": "nba-2026-12-01-TOR-HOU",
+      "home": "HOU",
+      "away": "TOR",
+      "pickedTeam": "HOU",
+      "pickedSide": "home",
+      "modelProb": 0.7755102040816326,
+      "confidenceTier": "extreme",
+      "extra": {
+        "gameId": "401910072",
+        "arena": "Toyota Center (Houston)",
+        "spread": 9.225300000000004,
+        "totalPoints": 228.2415,
+        "mostLikelyScore": "118-109"
+      }
+    },
+    {
+      "gameId": "nba-2026-12-01-LAC-PHX",
+      "home": "PHX",
+      "away": "LAC",
+      "pickedTeam": "PHX",
+      "pickedSide": "home",
+      "modelProb": 0.7222222222222222,
+      "confidenceTier": "extreme",
+      "extra": {
+        "gameId": "401910073",
+        "arena": "Mortgage Matchup Center",
+        "spread": 4.2971,
+        "totalPoints": 231.2205,
+        "mostLikelyScore": "118-113"
+      }
+    },
+    {
+      "gameId": "nba-2026-12-01-MIN-POR",
+      "home": "POR",
+      "away": "MIN",
+      "pickedTeam": "POR",
+      "pickedSide": "home",
+      "modelProb": 0.6448598130841121,
+      "confidenceTier": "medium",
+      "extra": {
+        "gameId": "401910074",
+        "arena": "Moda Center",
+        "spread": 0.6153000000000048,
+        "totalPoints": 231.5691,
+        "mostLikelyScore": "116-115"
+      }
+    }
+  ]
+}
