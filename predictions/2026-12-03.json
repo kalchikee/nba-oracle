@@ -1,0 +1,39 @@
+{
+  "sport": "NBA",
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-03T14:39:07.813Z",
+  "picks": [
+    {
+      "gameId": "nba-2026-12-03-WAS-MIA",
+      "home": "MIA",
+      "away": "WAS",
+      "pickedTeam": "MIA",
+      "pickedSide": "home",
+      "modelProb": 0.6448598130841121,
+      "confidenceTier": "medium",
+      "extra": {
+        "gameId": "401910086",
+        "arena": "Kaseya Center",
+        "spread": 8.954000000000008,
+        "totalPoints": 225.2114,
+        "mostLikelyScore": "117-108"
+      }
+    },
+    {
+      "gameId": "nba-2026-12-03-UTA-POR",
+      "home": "POR",
+      "away": "UTA",
+      "pickedTeam": "POR",
+      "pickedSide": "home",
+      "modelProb": 0.7755102040816326,
+      "confidenceTier": "extreme",
+      "extra": {
+        "gameId": "401910089",
+        "arena": "Moda Center",
+        "spread": 4.5926000000000045,
+        "totalPoints": 228.2798,
+        "mostLikelyScore": "116-112"
+      }
+    }
+  ]
+}
