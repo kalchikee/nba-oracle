@@ -1,0 +1,23 @@
+{
+  "sport": "NBA",
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T20:26:27.238Z",
+  "picks": [
+    {
+      "gameId": "nba-2026-12-04-SAS-DAL",
+      "home": "DAL",
+      "away": "SAS",
+      "pickedTeam": "SAS",
+      "pickedSide": "away",
+      "modelProb": 0.625,
+      "confidenceTier": "medium",
+      "extra": {
+        "gameId": "401909451",
+        "arena": "American Airlines Center",
+        "spread": -8.658500000000004,
+        "totalPoints": 228.5661,
+        "mostLikelyScore": "110-118"
+      }
+    }
+  ]
+}
