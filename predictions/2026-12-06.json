@@ -1,0 +1,103 @@
+{
+  "sport": "NBA",
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T19:58:27.750Z",
+  "picks": [
+    {
+      "gameId": "nba-2026-12-06-PHX-HOU",
+      "home": "HOU",
+      "away": "PHX",
+      "pickedTeam": "HOU",
+      "pickedSide": "home",
+      "modelProb": 0.7222222222222222,
+      "confidenceTier": "extreme",
+      "extra": {
+        "gameId": "401937096",
+        "arena": "Toyota Center (Houston)",
+        "spread": 9.394199999999998,
+        "totalPoints": 228.56959999999998,
+        "mostLikelyScore": "119-109"
+      }
+    },
+    {
+      "gameId": "nba-2026-12-06-MIL-UTA",
+      "home": "UTA",
+      "away": "MIL",
+      "pickedTeam": "UTA",
+      "pickedSide": "home",
+      "modelProb": 0.6363636363636364,
+      "confidenceTier": "medium",
+      "extra": {
+        "gameId": "401937097",
+        "arena": "Delta Center",
+        "spread": 0.6843000000000075,
+        "totalPoints": 228.0273,
+        "mostLikelyScore": "114-113"
+      }
+    },
+    {
+      "gameId": "nba-2026-12-06-ORL-CLE",
+      "home": "CLE",
+      "away": "ORL",
+      "pickedTeam": "CLE",
+      "pickedSide": "home",
+      "modelProb": 0.6448598130841121,
+      "confidenceTier": "medium",
+      "extra": {
+        "gameId": "401937098",
+        "arena": "Rocket Arena",
+        "spread": 11.9465,
+        "totalPoints": 227.98930000000001,
+        "mostLikelyScore": "120-108"
+      }
+    },
+    {
+      "gameId": "nba-2026-12-06-WAS-NYK",
+      "home": "NYK",
+      "away": "WAS",
+      "pickedTeam": "NYK",
+      "pickedSide": "home",
+      "modelProb": 0.72,
+      "confidenceTier": "extreme",
+      "extra": {
+        "gameId": "401937099",
+        "arena": "Madison Square Garden",
+        "spread": 2.7676000000000016,
+        "totalPoints": 228.55759999999998,
+        "mostLikelyScore": "115-113"
+      }
+    },
+    {
+      "gameId": "nba-2026-12-06-LAC-MIN",
+      "home": "MIN",
+      "away": "LAC",
+      "pickedTeam": "MIN",
+      "pickedSide": "home",
+      "modelProb": 0.7755102040816326,
+      "confidenceTier": "extreme",
+      "extra": {
+        "gameId": "401937100",
+        "arena": "Target Center",
+        "spread": 9.380300000000005,
+        "totalPoints": 228.1301,
+        "mostLikelyScore": "119-109"
+      }
+    },
+    {
+      "gameId": "nba-2026-12-06-SAC-DEN",
+      "home": "DEN",
+      "away": "SAC",
+      "pickedTeam": "DEN",
+      "pickedSide": "home",
+      "modelProb": 0.8315789473684211,
+      "confidenceTier": "extreme",
+      "extra": {
+        "gameId": "401937102",
+        "arena": "Ball Arena",
+        "spread": 11.992000000000004,
+        "totalPoints": 225.88240000000002,
+        "mostLikelyScore": "119-107"
+      }
+    }
+  ]
+}
