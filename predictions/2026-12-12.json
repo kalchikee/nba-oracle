@@ -1,0 +1,87 @@
+{
+  "sport": "NBA",
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T05:20:27.549Z",
+  "picks": [
+    {
+      "gameId": "nba-2026-12-12-MIL-MEM",
+      "home": "MEM",
+      "away": "MIL",
+      "pickedTeam": "MEM",
+      "pickedSide": "home",
+      "modelProb": 0.8315789473684211,
+      "confidenceTier": "extreme",
+      "extra": {
+        "gameId": "401910090",
+        "arena": "FedExForum",
+        "spread": 4.476799999999997,
+        "totalPoints": 232.0884,
+        "mostLikelyScore": "118-113"
+      }
+    },
+    {
+      "gameId": "nba-2026-12-12-CHA-WAS",
+      "home": "WAS",
+      "away": "CHA",
+      "pickedTeam": "WAS",
+      "pickedSide": "home",
+      "modelProb": 0.75,
+      "confidenceTier": "extreme",
+      "extra": {
+        "gameId": "401910091",
+        "arena": "Capital One Arena",
+        "spread": 4.548599999999993,
+        "totalPoints": 228.511,
+        "mostLikelyScore": "116-112"
+      }
+    },
+    {
+      "gameId": "nba-2026-12-12-ORL-PHI",
+      "home": "PHI",
+      "away": "ORL",
+      "pickedTeam": "PHI",
+      "pickedSide": "home",
+      "modelProb": 0.6448598130841121,
+      "confidenceTier": "medium",
+      "extra": {
+        "gameId": "401910092",
+        "arena": "Xfinity Mobile Arena",
+        "spread": 1.357600000000005,
+        "totalPoints": 228.248,
+        "mostLikelyScore": "115-113"
+      }
+    },
+    {
+      "gameId": "nba-2026-12-12-GSW-CLE",
+      "home": "CLE",
+      "away": "GSW",
+      "pickedTeam": "CLE",
+      "pickedSide": "home",
+      "modelProb": 0.6448598130841121,
+      "confidenceTier": "medium",
+      "extra": {
+        "gameId": "401910093",
+        "arena": "Rocket Arena",
+        "spread": -0.9037999999999897,
+        "totalPoints": 228.3828,
+        "mostLikelyScore": "114-114"
+      }
+    },
+    {
+      "gameId": "nba-2026-12-12-NYK-MIA",
+      "home": "MIA",
+      "away": "NYK",
+      "pickedTeam": "MIA",
+      "pickedSide": "home",
+      "modelProb": 0.6448598130841121,
+      "confidenceTier": "medium",
+      "extra": {
+        "gameId": "401910094",
+        "arena": "Kaseya Center",
+        "spread": 6.356899999999996,
+        "totalPoints": 228.1293,
+        "mostLikelyScore": "117-111"
+      }
+    }
+  ]
+}
