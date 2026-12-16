@@ -1,7 +1,7 @@
 {
   "sport": "NBA",
   "date": "2026-12-16",
-  "generatedAt": "2026-12-16T05:39:41.142Z",
+  "generatedAt": "2026-12-16T20:51:22.412Z",
   "picks": [
     {
       "gameId": "nba-2026-12-16-WAS-BOS",
@@ -14,8 +14,8 @@
       "extra": {
         "gameId": "401910117",
         "arena": "TD Garden",
-        "spread": 0.5897000000000077,
-        "totalPoints": 228.3213,
+        "spread": 0.343599999999995,
+        "totalPoints": 228.385,
         "mostLikelyScore": "114-114"
       }
     },
@@ -30,8 +30,8 @@
       "extra": {
         "gameId": "401910119",
         "arena": "Little Caesars Arena",
-        "spread": -4.970399999999998,
-        "totalPoints": 228.45,
+        "spread": -4.739899999999992,
+        "totalPoints": 228.3875,
         "mostLikelyScore": "111-116"
       }
     },
@@ -46,8 +46,8 @@
       "extra": {
         "gameId": "401910120",
         "arena": "Gainbridge Fieldhouse",
-        "spread": 0.41899999999999693,
-        "totalPoints": 231.75779999999997,
+        "spread": 0.5900000000000034,
+        "totalPoints": 231.7948,
         "mostLikelyScore": "116-116"
       }
     },
@@ -62,8 +62,8 @@
       "extra": {
         "gameId": "401910123",
         "arena": "Scotiabank Arena",
-        "spread": -4.718299999999999,
-        "totalPoints": 225.0223,
+        "spread": -4.923199999999994,
+        "totalPoints": 225.16219999999998,
         "mostLikelyScore": "110-115"
       }
     },
@@ -78,8 +78,8 @@
       "extra": {
         "gameId": "401910125",
         "arena": "FedExForum",
-        "spread": -5.293000000000006,
-        "totalPoints": 228.201,
+        "spread": -5.286900000000003,
+        "totalPoints": 228.4111,
         "mostLikelyScore": "111-117"
       }
     },
@@ -94,8 +94,8 @@
       "extra": {
         "gameId": "401910127",
         "arena": "Paycom Center",
-        "spread": 10.385899999999992,
-        "totalPoints": 228.2553,
+        "spread": 10.191299999999998,
+        "totalPoints": 228.23669999999998,
         "mostLikelyScore": "119-109"
       }
     },
@@ -110,8 +110,8 @@
       "extra": {
         "gameId": "401910128",
         "arena": "Toyota Center (Houston)",
-        "spread": 4.527200000000008,
-        "totalPoints": 228.25639999999999,
+        "spread": 4.872400000000013,
+        "totalPoints": 228.03640000000001,
         "mostLikelyScore": "116-111"
       }
     },
@@ -126,8 +126,8 @@
       "extra": {
         "gameId": "401910129",
         "arena": "Target Center",
-        "spread": -4.387100000000004,
-        "totalPoints": 228.5557,
+        "spread": -4.5441,
+        "totalPoints": 228.19650000000001,
         "mostLikelyScore": "112-116"
       }
     }
