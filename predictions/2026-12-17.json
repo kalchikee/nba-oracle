@@ -1,0 +1,55 @@
+{
+  "sport": "NBA",
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T17:44:25.501Z",
+  "picks": [
+    {
+      "gameId": "nba-2026-12-17-POR-IND",
+      "home": "IND",
+      "away": "POR",
+      "pickedTeam": "IND",
+      "pickedSide": "home",
+      "modelProb": 0.6448598130841121,
+      "confidenceTier": "medium",
+      "extra": {
+        "gameId": "401910130",
+        "arena": "Gainbridge Fieldhouse",
+        "spread": 0.9929000000000059,
+        "totalPoints": 232.50650000000002,
+        "mostLikelyScore": "116-115"
+      }
+    },
+    {
+      "gameId": "nba-2026-12-17-DAL-PHI",
+      "home": "PHI",
+      "away": "DAL",
+      "pickedTeam": "PHI",
+      "pickedSide": "home",
+      "modelProb": 0.6448598130841121,
+      "confidenceTier": "medium",
+      "extra": {
+        "gameId": "401910131",
+        "arena": "Xfinity Mobile Arena",
+        "spread": 0.8928999999999974,
+        "totalPoints": 228.2931,
+        "mostLikelyScore": "114-113"
+      }
+    },
+    {
+      "gameId": "nba-2026-12-17-ATL-DEN",
+      "home": "DEN",
+      "away": "ATL",
+      "pickedTeam": "DEN",
+      "pickedSide": "home",
+      "modelProb": 0.6448598130841121,
+      "confidenceTier": "medium",
+      "extra": {
+        "gameId": "401910132",
+        "arena": "Ball Arena",
+        "spread": 2.0962999999999994,
+        "totalPoints": 222.36430000000001,
+        "mostLikelyScore": "112-110"
+      }
+    }
+  ]
+}
