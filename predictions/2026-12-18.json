@@ -1,0 +1,119 @@
+{
+  "sport": "NBA",
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T17:28:29.494Z",
+  "picks": [
+    {
+      "gameId": "nba-2026-12-18-OKC-CHA",
+      "home": "CHA",
+      "away": "OKC",
+      "pickedTeam": "OKC",
+      "pickedSide": "away",
+      "modelProb": 0.625,
+      "confidenceTier": "medium",
+      "extra": {
+        "gameId": "401910133",
+        "arena": "Spectrum Center",
+        "spread": -13.602800000000002,
+        "totalPoints": 228.2192,
+        "mostLikelyScore": "107-121"
+      }
+    },
+    {
+      "gameId": "nba-2026-12-18-UTA-BOS",
+      "home": "BOS",
+      "away": "UTA",
+      "pickedTeam": "BOS",
+      "pickedSide": "home",
+      "modelProb": 0.7755102040816326,
+      "confidenceTier": "extreme",
+      "extra": {
+        "gameId": "401910136",
+        "arena": "TD Garden",
+        "spread": -0.5302999999999969,
+        "totalPoints": 228.3591,
+        "mostLikelyScore": "114-114"
+      }
+    },
+    {
+      "gameId": "nba-2026-12-18-ORL-BKN",
+      "home": "BKN",
+      "away": "ORL",
+      "pickedTeam": "ORL",
+      "pickedSide": "away",
+      "modelProb": 0.625,
+      "confidenceTier": "medium",
+      "extra": {
+        "gameId": "401910137",
+        "arena": "Barclays Center",
+        "spread": -1.139400000000009,
+        "totalPoints": 228.50459999999998,
+        "mostLikelyScore": "113-115"
+      }
+    },
+    {
+      "gameId": "nba-2026-12-18-LAC-MIA",
+      "home": "MIA",
+      "away": "LAC",
+      "pickedTeam": "MIA",
+      "pickedSide": "home",
+      "modelProb": 0.8315789473684211,
+      "confidenceTier": "extreme",
+      "extra": {
+        "gameId": "401910134",
+        "arena": "Kaseya Center",
+        "spread": 6.801299999999998,
+        "totalPoints": 228.3293,
+        "mostLikelyScore": "117-111"
+      }
+    },
+    {
+      "gameId": "nba-2026-12-18-LAL-MIN",
+      "home": "MIN",
+      "away": "LAL",
+      "pickedTeam": "MIN",
+      "pickedSide": "home",
+      "modelProb": 0.6448598130841121,
+      "confidenceTier": "medium",
+      "extra": {
+        "gameId": "401910142",
+        "arena": "Target Center",
+        "spread": -3.9269000000000034,
+        "totalPoints": 228.55630000000002,
+        "mostLikelyScore": "112-116"
+      }
+    },
+    {
+      "gameId": "nba-2026-12-18-SAC-NOP",
+      "home": "NOP",
+      "away": "SAC",
+      "pickedTeam": "NOP",
+      "pickedSide": "home",
+      "modelProb": 0.72,
+      "confidenceTier": "extreme",
+      "extra": {
+        "gameId": "401910143",
+        "arena": "Smoothie King Center",
+        "spread": 4.977599999999995,
+        "totalPoints": 228.3294,
+        "mostLikelyScore": "116-112"
+      }
+    },
+    {
+      "gameId": "nba-2026-12-18-CHI-SAS",
+      "home": "SAS",
+      "away": "CHI",
+      "pickedTeam": "SAS",
+      "pickedSide": "home",
+      "modelProb": 0.7755102040816326,
+      "confidenceTier": "extreme",
+      "extra": {
+        "gameId": "401910144",
+        "arena": "Frost Bank Center",
+        "spread": -1.415300000000002,
+        "totalPoints": 227.8739,
+        "mostLikelyScore": "113-115"
+      }
+    }
+  ]
+}
