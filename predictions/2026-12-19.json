@@ -1,0 +1,23 @@
+{
+  "sport": "NBA",
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-19T16:38:48.915Z",
+  "picks": [
+    {
+      "gameId": "nba-2026-12-19-LAL-DEN",
+      "home": "DEN",
+      "away": "LAL",
+      "pickedTeam": "DEN",
+      "pickedSide": "home",
+      "modelProb": 0.6363636363636364,
+      "confidenceTier": "medium",
+      "extra": {
+        "gameId": "401910148",
+        "arena": "Ball Arena",
+        "spread": -1.5925999999999902,
+        "totalPoints": 223.18880000000001,
+        "mostLikelyScore": "110-112"
+      }
+    }
+  ]
+}
