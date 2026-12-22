@@ -1,0 +1,39 @@
+{
+  "sport": "NBA",
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T18:52:35.825Z",
+  "picks": [
+    {
+      "gameId": "nba-2026-12-22-TOR-WAS",
+      "home": "WAS",
+      "away": "TOR",
+      "pickedTeam": "WAS",
+      "pickedSide": "home",
+      "modelProb": 0.6448598130841121,
+      "confidenceTier": "medium",
+      "extra": {
+        "gameId": "401910169",
+        "arena": "Capital One Arena",
+        "spread": 0.2015999999999991,
+        "totalPoints": 228.45800000000003,
+        "mostLikelyScore": "114-114"
+      }
+    },
+    {
+      "gameId": "nba-2026-12-22-DET-OKC",
+      "home": "OKC",
+      "away": "DET",
+      "pickedTeam": "OKC",
+      "pickedSide": "home",
+      "modelProb": 0.6448598130841121,
+      "confidenceTier": "medium",
+      "extra": {
+        "gameId": "401910170",
+        "arena": "Paycom Center",
+        "spread": -0.5058000000000078,
+        "totalPoints": 228.26760000000002,
+        "mostLikelyScore": "114-114"
+      }
+    }
+  ]
+}
