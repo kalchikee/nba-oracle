@@ -1,0 +1,71 @@
+{
+  "sport": "NBA",
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T18:26:09.432Z",
+  "picks": [
+    {
+      "gameId": "nba-2026-12-25-SAS-NYK",
+      "home": "NYK",
+      "away": "SAS",
+      "pickedTeam": "SAS",
+      "pickedSide": "away",
+      "modelProb": 0.625,
+      "confidenceTier": "medium",
+      "extra": {
+        "gameId": "401909097",
+        "arena": "Madison Square Garden",
+        "spread": -9.442700000000002,
+        "totalPoints": 228.5943,
+        "mostLikelyScore": "109-119"
+      }
+    },
+    {
+      "gameId": "nba-2026-12-25-MIA-BOS",
+      "home": "BOS",
+      "away": "MIA",
+      "pickedTeam": "BOS",
+      "pickedSide": "home",
+      "modelProb": 0.6448598130841121,
+      "confidenceTier": "medium",
+      "extra": {
+        "gameId": "401909098",
+        "arena": "TD Garden",
+        "spread": -7.227199999999996,
+        "totalPoints": 228.10719999999998,
+        "mostLikelyScore": "110-118"
+      }
+    },
+    {
+      "gameId": "nba-2026-12-25-PHI-LAL",
+      "home": "LAL",
+      "away": "PHI",
+      "pickedTeam": "LAL",
+      "pickedSide": "home",
+      "modelProb": 0.6448598130841121,
+      "confidenceTier": "medium",
+      "extra": {
+        "gameId": "401909099",
+        "arena": "crypto.com Arena",
+        "spread": 3.80210000000001,
+        "totalPoints": 228.6725,
+        "mostLikelyScore": "116-112"
+      }
+    },
+    {
+      "gameId": "nba-2026-12-25-DEN-GSW",
+      "home": "GSW",
+      "away": "DEN",
+      "pickedTeam": "DEN",
+      "pickedSide": "away",
+      "modelProb": 0.625,
+      "confidenceTier": "medium",
+      "extra": {
+        "gameId": "401909101",
+        "arena": "Chase Center",
+        "spread": -5.731400000000008,
+        "totalPoints": 228.4254,
+        "mostLikelyScore": "111-117"
+      }
+    }
+  ]
+}
