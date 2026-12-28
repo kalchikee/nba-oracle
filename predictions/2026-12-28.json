@@ -1,0 +1,39 @@
+{
+  "sport": "NBA",
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T22:04:11.805Z",
+  "picks": [
+    {
+      "gameId": "nba-2026-12-28-CLE-BOS",
+      "home": "BOS",
+      "away": "CLE",
+      "pickedTeam": "BOS",
+      "pickedSide": "home",
+      "modelProb": 0.7222222222222222,
+      "confidenceTier": "extreme",
+      "extra": {
+        "gameId": "401910208",
+        "arena": "TD Garden",
+        "spread": -0.7401000000000124,
+        "totalPoints": 232.0351,
+        "mostLikelyScore": "115-116"
+      }
+    },
+    {
+      "gameId": "nba-2026-12-28-MIN-DEN",
+      "home": "DEN",
+      "away": "MIN",
+      "pickedTeam": "DEN",
+      "pickedSide": "home",
+      "modelProb": 0.72,
+      "confidenceTier": "extreme",
+      "extra": {
+        "gameId": "401910210",
+        "arena": "Ball Arena",
+        "spread": 5.4863,
+        "totalPoints": 226.0493,
+        "mostLikelyScore": "115-110"
+      }
+    }
+  ]
+}
