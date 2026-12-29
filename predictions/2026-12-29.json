@@ -1,0 +1,71 @@
+{
+  "sport": "NBA",
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T19:41:48.034Z",
+  "picks": [
+    {
+      "gameId": "nba-2026-12-29-LAC-IND",
+      "home": "IND",
+      "away": "LAC",
+      "pickedTeam": "IND",
+      "pickedSide": "home",
+      "modelProb": 0.7443831123744447,
+      "confidenceTier": "extreme",
+      "extra": {
+        "gameId": "401910213",
+        "arena": "Gainbridge Fieldhouse",
+        "spread": 2.0734999999999957,
+        "totalPoints": 228.2757,
+        "mostLikelyScore": "115-113"
+      }
+    },
+    {
+      "gameId": "nba-2026-12-29-MIL-OKC",
+      "home": "OKC",
+      "away": "MIL",
+      "pickedTeam": "OKC",
+      "pickedSide": "home",
+      "modelProb": 0.8315789473684211,
+      "confidenceTier": "extreme",
+      "extra": {
+        "gameId": "401910216",
+        "arena": "Paycom Center",
+        "spread": 7.913499999999999,
+        "totalPoints": 227.7917,
+        "mostLikelyScore": "118-110"
+      }
+    },
+    {
+      "gameId": "nba-2026-12-29-PHI-SAC",
+      "home": "SAC",
+      "away": "PHI",
+      "pickedTeam": "PHI",
+      "pickedSide": "away",
+      "modelProb": 0.625,
+      "confidenceTier": "medium",
+      "extra": {
+        "gameId": "401910218",
+        "arena": "Golden 1 Center",
+        "spread": -3.6595000000000084,
+        "totalPoints": 231.6601,
+        "mostLikelyScore": "114-117"
+      }
+    },
+    {
+      "gameId": "nba-2026-12-29-HOU-LAL",
+      "home": "LAL",
+      "away": "HOU",
+      "pickedTeam": "HOU",
+      "pickedSide": "away",
+      "modelProb": 0.625,
+      "confidenceTier": "medium",
+      "extra": {
+        "gameId": "401910219",
+        "arena": "crypto.com Arena",
+        "spread": -1.734499999999997,
+        "totalPoints": 224.8117,
+        "mostLikelyScore": "111-113"
+      }
+    }
+  ]
+}
