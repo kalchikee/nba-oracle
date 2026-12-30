@@ -1,0 +1,71 @@
+{
+  "sport": "NBA",
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T19:08:43.160Z",
+  "picks": [
+    {
+      "gameId": "nba-2026-12-30-NOP-DET",
+      "home": "DET",
+      "away": "NOP",
+      "pickedTeam": "DET",
+      "pickedSide": "home",
+      "modelProb": 0.8315789473684211,
+      "confidenceTier": "extreme",
+      "extra": {
+        "gameId": "401910220",
+        "arena": "Little Caesars Arena",
+        "spread": -0.18859999999999388,
+        "totalPoints": 231.54559999999998,
+        "mostLikelyScore": "115-116"
+      }
+    },
+    {
+      "gameId": "nba-2026-12-30-WAS-TOR",
+      "home": "TOR",
+      "away": "WAS",
+      "pickedTeam": "WAS",
+      "pickedSide": "away",
+      "modelProb": 0.625,
+      "confidenceTier": "medium",
+      "extra": {
+        "gameId": "401910221",
+        "arena": "Scotiabank Arena",
+        "spread": 0.7045999999999992,
+        "totalPoints": 224.7028,
+        "mostLikelyScore": "112-112"
+      }
+    },
+    {
+      "gameId": "nba-2026-12-30-PHI-PHX",
+      "home": "PHX",
+      "away": "PHI",
+      "pickedTeam": "PHI",
+      "pickedSide": "away",
+      "modelProb": 0.625,
+      "confidenceTier": "medium",
+      "extra": {
+        "gameId": "401910223",
+        "arena": "Mortgage Matchup Center",
+        "spread": 0.17360000000000753,
+        "totalPoints": 224.94920000000002,
+        "mostLikelyScore": "112-112"
+      }
+    },
+    {
+      "gameId": "nba-2026-12-30-HOU-GSW",
+      "home": "GSW",
+      "away": "HOU",
+      "pickedTeam": "HOU",
+      "pickedSide": "away",
+      "modelProb": 0.7307692307692308,
+      "confidenceTier": "extreme",
+      "extra": {
+        "gameId": "401910225",
+        "arena": "Chase Center",
+        "spread": -5.409899999999993,
+        "totalPoints": 224.5701,
+        "mostLikelyScore": "109-115"
+      }
+    }
+  ]
+}
