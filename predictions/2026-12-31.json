@@ -1,0 +1,87 @@
+{
+  "sport": "NBA",
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T19:36:59.524Z",
+  "picks": [
+    {
+      "gameId": "nba-2026-12-31-MIL-ATL",
+      "home": "ATL",
+      "away": "MIL",
+      "pickedTeam": "ATL",
+      "pickedSide": "home",
+      "modelProb": 0.7755102040816326,
+      "confidenceTier": "extreme",
+      "extra": {
+        "gameId": "401910227",
+        "arena": "State Farm Arena",
+        "spread": 1.9284999999999997,
+        "totalPoints": 228.36309999999997,
+        "mostLikelyScore": "115-113"
+      }
+    },
+    {
+      "gameId": "nba-2026-12-31-LAC-CLE",
+      "home": "CLE",
+      "away": "LAC",
+      "pickedTeam": "CLE",
+      "pickedSide": "home",
+      "modelProb": 0.8315789473684211,
+      "confidenceTier": "extreme",
+      "extra": {
+        "gameId": "401910228",
+        "arena": "Rocket Arena",
+        "spread": 7.0674999999999955,
+        "totalPoints": 231.7201,
+        "mostLikelyScore": "119-112"
+      }
+    },
+    {
+      "gameId": "nba-2026-12-31-ORL-IND",
+      "home": "IND",
+      "away": "ORL",
+      "pickedTeam": "IND",
+      "pickedSide": "home",
+      "modelProb": 0.6448598130841121,
+      "confidenceTier": "medium",
+      "extra": {
+        "gameId": "401910229",
+        "arena": "Gainbridge Fieldhouse",
+        "spread": 2.435999999999993,
+        "totalPoints": 228.09980000000002,
+        "mostLikelyScore": "115-113"
+      }
+    },
+    {
+      "gameId": "nba-2026-12-31-LAL-NOP",
+      "home": "NOP",
+      "away": "LAL",
+      "pickedTeam": "LAL",
+      "pickedSide": "away",
+      "modelProb": 0.625,
+      "confidenceTier": "medium",
+      "extra": {
+        "gameId": "401910232",
+        "arena": "Smoothie King Center",
+        "spread": -5.489899999999992,
+        "totalPoints": 231.55270000000002,
+        "mostLikelyScore": "113-118"
+      }
+    },
+    {
+      "gameId": "nba-2026-12-31-MIA-OKC",
+      "home": "OKC",
+      "away": "MIA",
+      "pickedTeam": "OKC",
+      "pickedSide": "home",
+      "modelProb": 0.6818181818181818,
+      "confidenceTier": "high",
+      "extra": {
+        "gameId": "401910233",
+        "arena": "Paycom Center",
+        "spread": -6.371200000000002,
+        "totalPoints": 228.1026,
+        "mostLikelyScore": "111-117"
+      }
+    }
+  ]
+}
