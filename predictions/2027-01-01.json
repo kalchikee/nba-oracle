@@ -1,0 +1,55 @@
+{
+  "sport": "NBA",
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T19:32:06.849Z",
+  "picks": [
+    {
+      "gameId": "nba-2027-01-01-SAS-WAS",
+      "home": "WAS",
+      "away": "SAS",
+      "pickedTeam": "SAS",
+      "pickedSide": "away",
+      "modelProb": 0.7341734059922764,
+      "confidenceTier": "extreme",
+      "extra": {
+        "gameId": "401910235",
+        "arena": "Capital One Arena",
+        "spread": -9.870999999999995,
+        "totalPoints": 228.1202,
+        "mostLikelyScore": "109-119"
+      }
+    },
+    {
+      "gameId": "nba-2027-01-01-PHI-MIL",
+      "home": "MIL",
+      "away": "PHI",
+      "pickedTeam": "PHI",
+      "pickedSide": "away",
+      "modelProb": 0.625,
+      "confidenceTier": "medium",
+      "extra": {
+        "gameId": "401910238",
+        "arena": "Fiserv Forum",
+        "spread": -6.394499999999994,
+        "totalPoints": 228.2259,
+        "mostLikelyScore": "111-117"
+      }
+    },
+    {
+      "gameId": "nba-2027-01-01-BOS-UTA",
+      "home": "UTA",
+      "away": "BOS",
+      "pickedTeam": "BOS",
+      "pickedSide": "away",
+      "modelProb": 0.625,
+      "confidenceTier": "medium",
+      "extra": {
+        "gameId": "401910240",
+        "arena": "Delta Center",
+        "spread": -6.075599999999994,
+        "totalPoints": 227.93939999999998,
+        "mostLikelyScore": "111-117"
+      }
+    }
+  ]
+}
