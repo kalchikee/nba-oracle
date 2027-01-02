@@ -1,0 +1,71 @@
+{
+  "sport": "NBA",
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T17:57:43.427Z",
+  "picks": [
+    {
+      "gameId": "nba-2027-01-02-NYK-DEN",
+      "home": "DEN",
+      "away": "NYK",
+      "pickedTeam": "DEN",
+      "pickedSide": "home",
+      "modelProb": 0.7755102040816326,
+      "confidenceTier": "extreme",
+      "extra": {
+        "gameId": "401910242",
+        "arena": "Ball Arena",
+        "spread": 8.360299999999995,
+        "totalPoints": 229.4177,
+        "mostLikelyScore": "119-110"
+      }
+    },
+    {
+      "gameId": "nba-2027-01-02-MIA-NOP",
+      "home": "NOP",
+      "away": "MIA",
+      "pickedTeam": "MIA",
+      "pickedSide": "away",
+      "modelProb": 0.625,
+      "confidenceTier": "medium",
+      "extra": {
+        "gameId": "401910244",
+        "arena": "Smoothie King Center",
+        "spread": -8.347999999999999,
+        "totalPoints": 228.5618,
+        "mostLikelyScore": "110-118"
+      }
+    },
+    {
+      "gameId": "nba-2027-01-02-UTA-OKC",
+      "home": "OKC",
+      "away": "UTA",
+      "pickedTeam": "OKC",
+      "pickedSide": "home",
+      "modelProb": 0.6448598130841121,
+      "confidenceTier": "medium",
+      "extra": {
+        "gameId": "401910247",
+        "arena": "Paycom Center",
+        "spread": 1.5379999999999967,
+        "totalPoints": 224.81740000000002,
+        "mostLikelyScore": "113-111"
+      }
+    },
+    {
+      "gameId": "nba-2027-01-02-SAC-PHX",
+      "home": "PHX",
+      "away": "SAC",
+      "pickedTeam": "PHX",
+      "pickedSide": "home",
+      "modelProb": 0.72,
+      "confidenceTier": "extreme",
+      "extra": {
+        "gameId": "401910249",
+        "arena": "Mortgage Matchup Center",
+        "spread": 5.648200000000003,
+        "totalPoints": 224.8182,
+        "mostLikelyScore": "115-109"
+      }
+    }
+  ]
+}
